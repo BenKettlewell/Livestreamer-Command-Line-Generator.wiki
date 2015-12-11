@@ -16,5 +16,6 @@ How to make current code work with folder structure
 Find meta information about Season (Or Volume) and extract it. Add functionality to auto-grab that for episodes.
 
 How to manage tracking new shows
-- Analyse upcoming stream on crunchyroll's homepage. Find anything that is on the "keep up-to-date" list and schedule the download for 1 hour after air.
-- 
+Analyse upcoming stream on crunchyroll's homepage. Find anything that is on the "keep up-to-date" list and schedule the download for 1 hour after air.
+
+How to get info from web?
